@@ -12,7 +12,6 @@ import {
   MapPin,
   Clock,
   Users,
-  Sparkles,
   Heart,
   Brain,
   Zap,
@@ -314,7 +313,7 @@ function HeroSection() {
         <div className="text-center">
           {/* Badge */}
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-orange-500/20 border border-orange-500/30 text-orange-300 text-sm font-medium mb-6 animate-fade-in-up">
-            <Sparkles className="w-4 h-4" />
+            <Sunrise className="w-4 h-4" />
             <span>Imersão Presencial - Vagas Limitadas</span>
           </div>
 
@@ -614,9 +613,10 @@ function AudienceSection() {
 
         <AnimatedSection delay={300} className="mt-12 text-center">
           <Card className="inline-block bg-gradient-to-r from-orange-500 to-red-500 border-0 shadow-xl">
-            <CardContent className="p-6">
-              <p className="text-white text-lg font-medium">
-                ✨ Se você sente um chamado interno para mudança, este é o seu momento!
+            <CardContent className="p-6 flex items-center justify-center gap-3 text-white">
+              <Flame className="w-6 h-6 text-yellow-300" />
+              <p className="text-lg font-medium">
+                Se você sente um chamado interno para mudança, este é o seu momento!
               </p>
             </CardContent>
           </Card>
@@ -1019,9 +1019,9 @@ function CTASection() {
           <Badge className="bg-orange-500/20 text-orange-300 border-orange-500/30 mb-6">
             Última Chance
           </Badge>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-white mb-6">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-white mb-6 leading-tight">
             Sua Transformação Começa
-            <span className="block text-gradient-warm mt-2">Agora!</span>
+            <span className="block text-gradient-warm mt-2 pb-2 overflow-visible">Agora!</span>
           </h2>
           <p className="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
             Não deixe para depois o que pode mudar sua vida para sempre. As vagas são limitadas e se preenchendo rapidamente.
