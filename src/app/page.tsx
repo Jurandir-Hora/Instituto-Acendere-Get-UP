@@ -93,14 +93,14 @@ function CountdownTimer() {
 }
 
 // Animated Section Wrapper
-function AnimatedSection({ 
-  children, 
-  className = '', 
-  delay = 0 
-}: { 
+function AnimatedSection({
+  children,
+  className = '',
+  delay = 0
+}: {
   children: React.ReactNode
   className?: string
-  delay?: number 
+  delay?: number
 }) {
   const [isVisible, setIsVisible] = useState(false)
   const ref = useRef<HTMLDivElement>(null)
@@ -125,11 +125,10 @@ function AnimatedSection({
   return (
     <div
       ref={ref}
-      className={`transition-all duration-1000 ease-out ${className} ${
-        isVisible 
-          ? 'opacity-100 translate-y-0' 
-          : 'opacity-0 translate-y-10'
-      }`}
+      className={`transition-all duration-1000 ease-out ${className} ${isVisible
+        ? 'opacity-100 translate-y-0'
+        : 'opacity-0 translate-y-10'
+        }`}
       style={{ transitionDelay: `${delay}ms` }}
     >
       {children}
@@ -152,11 +151,10 @@ function StickyFooter() {
 
   return (
     <div
-      className={`fixed bottom-0 left-0 right-0 z-50 transition-all duration-500 ${
-        isVisible 
-          ? 'translate-y-0 opacity-100' 
-          : 'translate-y-full opacity-0'
-      }`}
+      className={`fixed bottom-0 left-0 right-0 z-50 transition-all duration-500 ${isVisible
+        ? 'translate-y-0 opacity-100'
+        : 'translate-y-full opacity-0'
+        }`}
     >
       <div className="bg-gradient-to-r from-orange-600 via-red-600 to-orange-600 shadow-2xl border-t border-orange-500/50">
         <div className="max-w-7xl mx-auto px-4 py-3 flex flex-col sm:flex-row items-center justify-between gap-2">
@@ -206,19 +204,25 @@ function Navigation() {
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled 
-          ? 'bg-white/95 backdrop-blur-md shadow-lg' 
-          : 'bg-transparent'
-      }`}
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled
+        ? 'bg-white/95 backdrop-blur-md shadow-lg'
+        : 'bg-transparent'
+        }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 sm:h-20">
           {/* Logo */}
           <a href="#" className="flex items-center gap-2">
-            <div className={`font-black text-xl sm:text-2xl tracking-tight ${
-              isScrolled ? 'text-orange-600' : 'text-white'
-            }`}>
+            <div className="relative w-10 h-10 sm:w-12 sm:h-12">
+              <Image
+                src="/logo.png"
+                alt="GET UP! Logo"
+                fill
+                className="object-contain"
+              />
+            </div>
+            <div className={`font-black text-xl sm:text-2xl tracking-tight ${isScrolled ? 'text-orange-600' : 'text-white'
+              }`}>
               GET UP<span className="text-red-500">!</span>
             </div>
           </a>
@@ -229,9 +233,8 @@ function Navigation() {
               <a
                 key={link.href}
                 href={link.href}
-                className={`text-sm font-medium transition-colors hover:text-orange-500 ${
-                  isScrolled ? 'text-gray-700' : 'text-white/90 hover:text-white'
-                }`}
+                className={`text-sm font-medium transition-colors hover:text-orange-500 ${isScrolled ? 'text-gray-700' : 'text-white/90 hover:text-white'
+                  }`}
               >
                 {link.label}
               </a>
@@ -250,9 +253,8 @@ function Navigation() {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className={`lg:hidden p-2 rounded-lg ${
-              isScrolled ? 'text-gray-700' : 'text-white'
-            }`}
+            className={`lg:hidden p-2 rounded-lg ${isScrolled ? 'text-gray-700' : 'text-white'
+              }`}
           >
             {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>

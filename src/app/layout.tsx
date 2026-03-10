@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   keywords: ["transformação pessoal", "imersão", "desenvolvimento pessoal", "Rogério Dias", "consciência", "libertação", "autoconhecimento", "GET UP", "São Bernardo do Campo"],
   authors: [{ name: "GET UP! Imersão Transformacional" }],
   icons: {
-    icon: "/logo.svg",
+    icon: "/logo.png",
   },
   openGraph: {
     title: "GET UP! - Imersão Transformacional",
